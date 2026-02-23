@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homet</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/font.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/media.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="#" class="logo"><img src="assets/images/Logo.png" alt="logo"></a>
+            <nav class="menus-link">
+                <i class="fa-solid fa-bars" onclick="handleShowHide()"></i>
+                <ul id="menus">
+                    <i class="fa-solid fa-xmark" onclick="handleShowHide()"></i>
+                    <li><a href="#">home</a></li>
+                    <li><a href="#">about us</a></li>
+                    <li>
+                        <a href="#">
+                            package
+                            <i class="fa fa-angle-down"></i>
+                        </a>
+                        <ul class="submenu">
+                            <li>
+                                <a href="#">Domestic Packages<i class="fa fa-angle-down"></i></a>
+                                <ul class="subsubmenu">
+                                    <li><a href="#">Goa Package</a></li>
+                                    <li><a href="#">Manali Package</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">International Packages<i class="fa fa-angle-down"></i></a></li>
+                            <li><a href="#">Monsoon Packages<i class="fa fa-angle-down"></i></a></li>
+                            <li><a href="#">Winter Packages<i class="fa fa-angle-down"></i></a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">destintion<i class="fa fa-angle-down"></i></a></li>
+                    <li><a href="#">blog<i class="fa fa-angle-down"></i></a></li>
+                    <li><a href="#">contact</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="search">
+                <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
+            </a>
+        </div>
+    </header>
+    <main>
+        <section id="hero-section">
+            <div class="container">
+                <div class="hero-text">
+                    <h1>Make in <br> your journey</h1>
+                    <p>Explore the world with what you love beautiful natural beauty.</p>
+                    <form class="hero-search">
+                        <!-- <label for="location">Location</label> -->
+                        <select class="location" name="location">
+                            <option value="location">Location</option>
+                            <option value="delhi">delhi</option>
+                            <option value="mubai">mubai</option>
+                            <option value="pune">pune</option>
+                            <option value="surat">surat</option>
+                            <option value="ahemdabad">ahemdabad</option>
+                        </select>
+                        <!-- <label for="date">Date</label> -->
+                        <select class="date" name="date">
+                            <option value="date">Date</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <!-- <label for="pepole">People</label> -->
+                        <select class="pepole" name="pepole">
+                            <option value="people">People</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <input type="submit" value="Explore Now" class="hero-btn">
+                    </form>
+                    <p class="destination">
+                        Popular Place : Bali, Istanbul, Rome, Paris.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-us">
+            <div class="container">
+                <h2 class="main-title">About US</h2>
+                <p class="sub-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                    incididunt ut labore et dolore magna aliqua.</p>
+                <div class="row about-content">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="about-text">
+                            <img src="assets/images/a1.png" alt="">
+                            <h3>Great team work</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tempor nunc non neque
+                                euismod porttitor. Nullam lacus est, tincidunt eget sapien eget, maximus convallis
+                                massa. Curabitur quis tellus a tortor egestas viverra.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="about-text">
+                            <img src="assets/images/a2.png" alt="">
+                            <h3>Our vision</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam..
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="about-text">
+                            <img src="assets/images/a3.png" alt="">
+                            <h3>Our mision</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam..
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row about_us2">
+                    <div class="col-12 col-lg-6">
+                        <div class="about2-img">
+                            <img src="assets/images/founder.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 aboutus2_text">
+                        <img src="assets/images/aboutus2_quots.png" alt="">
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc porttitor sapien et urna
+                            tincidunt fringilla. Vivamus at augue interdum, blandit arcu quis, laoreet ipsum. In eu
+                            ipsum urna. Suspendisse suscipit est et neque.
+                        </p>
+                        <p>
+                            Mauris tempor tellus ante, ut fermentum erat gravida vel. Class aptent taciti sociosqu
+                            ad litora torquent per conubia nostra, per inceptos himenaeos. Aenean nec justo dui. Ut
+                            et consequat dui, a malesuada ipsum. Pellentesque nec turpis viverra, blandit mi a,
+                            accumsan justo.
+                        </p>
+                        <h4>Siti Sarah</h4>
+                        <h5>Founder Travosca</h5>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pacakges">
+            <div class="container">
+                <h2 class="main-title">Packages</h2>
+                <p class="sub-title">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.
+                </p>
+
+                <div class="row package-title">
+                    <div class="leftside-title">
+                        <h2 class="main-title package-maintitle">Popular Packages</h2>
+                        <p class="sub-title package-subtitle">
+                            lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna
+                        </p>
+                    </div>
+                    <a href="#" class="btn">Discover more</a>
+                </div>
+
+                <div class="row packages-list">
+                    <div class="col-md-6 col-xl-4">
+                        <div class="packages-card">
+                            <div class="pac-img">
+                                <img src="assets/images/paris.jpg" alt="">
+                            </div>
+                            <div class="card-text">
+                                <div class="row card-text_first">
+                                    <h3>Paris</h3>
+                                    <h4>$299.00/2days</h4>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consect adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore
+                                    incididunt ut labore et dolore
+                                </p>
+                                <div class="row card-text_third">
+                                    <img src="assets/images/star.png" alt="" class="star_img">
+
+                                    <a href="#" class="btn">Booking now</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2nd card -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="packages-card">
+                            <div class="pac-img">
+                                <img src="assets/images/swiss.jpg" alt="">
+                            </div>
+                            <div class="card-text">
+                                <div class="row card-text_first">
+                                    <h3>Swiss</h3>
+                                    <h4>$299.00/3days</h4>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consect adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore
+                                    incididunt ut labore et dolore
+                                </p>
+                                <div class="row card-text_third">
+                                    <img src="assets/images/star.png" alt="" class="star_img">
+
+                                    <a href="#" class="btn">Booking now</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3rd card -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="packages-card">
+                            <div class="pac-img">
+                                <img src="assets/images/thailens.jpg" alt="">
+                            </div>
+                            <div class="card-text">
+                                <div class="row card-text_first">
+                                    <h3>Thailand</h3>
+                                    <h4>$299.00/2days</h4>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consect adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore
+                                    incididunt ut labore et dolore
+                                </p>
+                                <div class="row card-text_third">
+                                    <img src="assets/images/star.png" alt="" class="star_img">
+
+                                    <a href="#" class="btn">Booking now</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4 card -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="packages-card">
+                            <div class="pac-img">
+                                <img src="assets/images/talwan.jpg" alt="">
+                            </div>
+                            <div class="card-text">
+                                <div class="row card-text_first">
+                                    <h3>Taiwan</h3>
+                                    <h4>$299.00/2days</h4>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consect adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore
+                                    incididunt ut labore et dolore
+                                </p>
+                                <div class="row card-text_third">
+                                    <img src="assets/images/star.png" alt="" class="star_img">
+
+                                    <a href="#" class="btn">Booking now</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5 card -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="packages-card">
+                            <div class="pac-img">
+                                <img src="assets/images/indonesia.jpg" alt="">
+                            </div>
+                            <div class="card-text">
+                                <div class="row card-text_first">
+                                    <h3>Indonesi</h3>
+                                    <h4>$299.00/2days</h4>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consect adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore
+                                    incididunt ut labore et dolore
+                                </p>
+                                <div class="row card-text_third">
+                                    <img src="assets/images/star.png" alt="" class="star_img">
+
+                                    <a href="#" class="btn">Booking now</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6card -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="packages-card">
+                            <div class="pac-img">
+                                <img src="assets/images/singapure.jpg" alt="">
+                            </div>
+                            <div class="card-text">
+                                <div class="row card-text_first">
+                                    <h3>Singapore</h3>
+                                    <h4>$299.00/2days</h4>
+                                </div>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consect adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore
+                                    incididunt ut labore et dolore
+                                </p>
+                                <div class="row card-text_third">
+                                    <img src="assets/images/star.png" alt="" class="star_img">
+
+                                    <a href="#" class="btn">Booking now</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="destination">
+            <div class="container">
+                <h2 class="main-title">Destination</h2>
+                <p class="sub-title">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.
+                </p>
+                <div class="swiper destination-list">
+                    <div class="swiper-wrapper destination-wrapper">
+                        <div class="swiper-slide destination-card">
+                            <div class="destination-img">
+                                <img src="assets/images/paris.jpg" alt="">
+                            </div>
+                            <div class="destination-text">
+                                <div class="destination-quatation">“</div>
+                                <h3>paris</h3>
+                                <p>
+                                    Bali is a beautiful tourist spot and is visited by many travelers.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide destination-card">
+                            <div class="destination-img">
+                                <img src="assets/images/singapure.jpg" alt="">
+                            </div>
+                            <div class="destination-text">
+                                <div class="destination-quatation">“</div>
+                                <h3>Singapure</h3>
+                                <p>
+                                    Bali is a beautiful tourist spot and is visited by many travelers.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide destination-card">
+                            <div class="destination-img">
+                                <img src="assets/images/swiss.jpg" alt="">
+                            </div>
+                            <div class="destination-text">
+                                <div class="destination-quatation">“</div>
+                                <h3>Swiss</h3>
+                                <p>
+                                    Bali is a beautiful tourist spot and is visited by many travelers.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide destination-card">
+                            <div class="destination-img">
+                                <img src="assets/images/indonesia.jpg" alt="">
+                            </div>
+                            <div class="destination-text">
+                                <div class="destination-quatation">“</div>
+                                <h3>Indonesia.</h3>
+                                <p>
+                                    Bali is a beautiful tourist spot and is visited by many travelers.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide destination-card">
+                            <div class="destination-img">
+                                <img src="assets/images/thailens.jpg" alt="">
+                            </div>
+                            <div class="destination-text">
+                                <div class="destination-quatation">“</div>
+                                <h3>Thailens</h3>
+                                <p>
+                                    Bali is a beautiful tourist spot and is visited by many travelers.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide destination-card">
+                            <div class="destination-img">
+                                <img src="assets/images/talwan.jpg" alt="">
+                            </div>
+                            <div class="destination-text">
+                                <div class="destination-quatation">“</div>
+                                <h3>Talwan</h3>
+                                <p>
+                                    Bali is a beautiful tourist spot and is visited by many travelers.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- If we need navigation buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog">
+            <div class="container">
+                <h2 class="main-title">Blog</h2>
+                <p class="sub-title">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.
+                </p>
+
+                <div class="row blog-container">
+                    <div class="col-md-12 col-xl-5">
+                        <div class="row blog-tips">
+                            <div class="col-md-6 col-xl-12 tips-card">
+                                <div class="tips-des">
+                                    <h4>Perfect | Tips</h4>
+                                    <h3>
+                                        9 Popular Travel Destintion on Sale in 2022
+                                        -
+                                    </h3>
+                                    <p>
+                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                        incididunt ut labore et dolore magna
+                                    </p>
+                                    <a href="#" class="btn">Rread More</a>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-xl-12  tips-card">
+                                <div class="tips-des">
+                                    <h4>Tips | Travel</h4>
+                                    <h3>
+                                        How Are We Going to Travel in 2022<br>
+                                        -
+                                    </h3>
+                                    <p>
+                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                        incididunt ut labore et dolore magna
+                                    </p>
+                                    <a href="#" class="btn">Rread More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12 col-xl-7 rigth-blog">
+                        <div class="blog-img">
+                            <img src="assets/images/blog_img.jpg" alt="">
+                        </div>
+                        <div class="blog-text">
+                            <h4>Stories | Tips</h4>
+                            <h3>
+                                Travel Stories For Now and the Future
+                            </h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt ut labore et dolore magna
+                            </p>
+                            <a href="#" class="btn">Rread More</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2 class="main-title">Contact</h2>
+                <p class="sub-title">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.
+                </p>
+                <div class="row contact-us">
+                    <div class="col-12 col-md-12 col-lg-9 col-xl-6">
+                        <div class="contactus-form">
+                            <form>
+                                <input type="text" name="name" placeholder="your Name">
+                                <input type="email" name="email" placeholder="Your Email">
+                                <input type="text" name="subject" placeholder="Suject">
+                                <textarea rows="5" placeholder="Your Messaage"></textarea>
+                                <input type="submit" class="btn send-btn" value="Send Messaage">
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-12 col-xl-6">
+                        <div class="getin-touch">
+                            <h2 class="getintouch-title">Get In Touch</h2>
+                            <p class="getintouch-subtitle">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt ut labore et dolore magna
+                            </p>
+                            <div class="row contact-info">
+                                <div class="col-md-6">
+                                    <h4>Lhoksemawe, Aceh</h4>
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-phone"></i>
+                                        +62 6943 6956
+                                    </a>
+
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        contact@domain.com
+                                    </a>
+
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Jl. Darussalam Hagu selatan
+                                    </a>
+                                </div>
+                                <div class="col-md-6">
+                                    <h4>Lhoksemawe, Aceh</h4>
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-phone"></i>
+                                        +62 6943 6956
+                                    </a>
+
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        contact@domain.com
+                                    </a>
+
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Jl. Darussalam Hagu selatan
+                                    </a>
+                                </div>
+                                <div class="col-md-6">
+                                    <h4>Lhoksemawe, Aceh</h4>
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-phone"></i>
+                                        +62 6943 6956
+                                    </a>
+
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        contact@domain.com
+                                    </a>
+
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Jl. Darussalam Hagu selatan
+                                    </a>
+                                </div>
+                                <div class="col-md-6">
+                                    <h4>Lhoksemawe, Aceh</h4>
+                                    <a href="#" class=" contacts-detail">
+                                        <i class="fa-solid fa-phone"></i>
+                                        +62 6943 6956
+                                    </a>
+
+                                    <a href="#" class="contacts-detail">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        contact@domain.com
+                                    </a>
+
+                                    <a href="#" class=" contacts-detail">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Jl. Darussalam Hagu selatan
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <div class="container">
+                <p class="sub-title">
+                    Gallery
+                </p>
+                <h2 class="main-title">
+                    Unforgettable moment
+                </h2>
+
+                <div class="row gallery-imges">
+                    <div class="col-12 col-lg-6">
+                        <div class="imges-gallery img">
+                            <img src="assets/images/bali.avif">
+                            <h3 class="gimg-text">Bali</h3>
+                        </div>
+                    </div>
+                    <div class="row col-12 col-lg-6 rigthside-images">
+                        <div class="col-12 col-md-12 rigth-img img">
+                            <img src="assets/images/dubai.jpg">
+                            <h3 class="gimg-text">Dubai</h3>
+                        </div>
+                        <div class="col-12 col-md-6 rigth-img">
+                            <div class="rigthg-img img img-fmr">
+                                <img src="assets/images/paris.jpg">
+                                <h3 class="gimg-text">Paris</h3>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 rigth-img">
+                            <div class="rigthg-img img">
+                                <img src="assets/images/italy.jpg">
+                                <h3 class="gimg-text">Italy</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonial">
+            <div class="testimonial-container">
+                <h4 id="testimonial-maintext">TESTIMONIAL</h4>
+                <h2 class="main-title">What our client say</h2>
+                <p class="sub-title">
+                    Create a visual identity for your company and a overall brand
+                </p>
+                <div class="swiper test-swiper">
+                    <div class="swiper-wrapper test-wrapper">
+                        <div class="swiper-slide">
+                            <div class="test-card">
+                                <img src="assets/images/test1.jpg" alt="" class="test-img">
+
+                                <div class="test-text">
+                                    <h4 class="test-name">Sara Jay</h4>
+                                    <h5 class="test-subtext">Treveller </h5>
+                                    <!-- <img src="assets/images/test-star.png" alt=""> -->
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="test-description">
+                                        Before we define any approach, we need to deline the brands overall goal. We
+                                        then
+                                        need to dive.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="test-card">
+                                <img src="assets/images/test1.jpg" alt="" class="test-img">
+                                <div class="test-text">
+                                    <h4 class="test-name">Cristian Daniel</h4>
+                                    <h5 class="test-subtext">Treveller </h5>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="test-description">
+                                        Before we define any approach, we need to deline the brands overall goal. We
+                                        then
+                                        need to dive.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="test-card">
+                                <img src="assets/images/test1.jpg" alt="" class="test-img">
+                                <div class="test-text">
+                                    <h4 class="test-name">Kausar Hasan</h4>
+                                    <h5 class="test-subtext">Treveller </h5>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="test-description">
+                                        Before we define any approach, we need to deline the brands overall goal. We
+                                        then
+                                        need to dive.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="swiper-slide ">
+                            <div class="test-card">
+                                <img src="assets/images/test1.jpg" alt="" class="test-img">
+                                <div class="test-text">
+                                    <h4 class="test-name">Rishbh Shah</h4>
+                                    <h5 class="test-subtext">Treveller </h5>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="test-description">
+                                        Before we define any approach, we need to deline the brands overall goal. We
+                                        then
+                                        need to dive.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide ">
+                            <div class="test-card">
+                                <img src="assets/images/test1.jpg" alt="" class="test-img">
+                                <div class="test-text">
+                                    <h4 class="test-name">Sara Jay</h4>
+                                    <h5 class="test-subtext">Treveller </h5>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="test-description">
+                                        Before we define any approach, we need to deline the brands overall goal. We
+                                        then
+                                        need to dive.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- If we need navigation buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="subscribe">
+            <div class="container">
+                <h2 class="main-title subscribe-maintitle sub-text">
+                    Subcribe to get special price
+                </h2>
+                <p class="sub-title subscribe-subtitle sub-text">
+                    Dont wanna miss something? subscribe right now and get special promotion and monthly newsletter
+                </p>
+                <form class="row sub-form sub-text">
+                    <!-- <div class="row"> -->
+                    <input type="email" name="email" placeholder="Type your  email here" class="email">
+                    <input type="submit" value="Subscribe" class="btn subscribe-btn">
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="row container footer">
+            <div class="col-12 col-md-6 col-xl-4">
+                <div class="footer-logo footer-part">
+                    <a href="#">
+                        <img src="assets/images/footer_logo.png" alt="">
+                    </a>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque pharetra condimentum.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+                <div class="footer-contactinfo footer-part">
+                    <h3 class="footer-title">Contact Information</h3>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-location-dot"></i>
+                                732 Despard St, Atlanta
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-envelope"></i>
+                                info@traveller.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-phone"></i>
+                                +97 888 8888
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-2">
+                <div class="footer-quicklink footer-part">
+                    <h3 class="footer-title">Quick Link</h3>
+                    <ul>
+                        <li>
+                            <a href="#">Home</a>
+                        </li>
+                        <li>
+                            <a href="#">About Us</a>
+                        </li>
+                        <li>
+                            <a href="#">Tours</a>
+                        </li>
+                        <li>
+                            <a href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+                <div class="footer-followus footer-part">
+                    <h3 class="footer-title">Follow Us</h3>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".destination-list", {
+            slidesPerView: 1,
+            spaceBetween: 10,
+            loop: true,
+            breakpoints: {
+                640: {
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 40,
+                },
+                1200: {
+                    slidesPerView: 3,
+                    spaceBetween: 50,
+                },
+            },
+            // Navigation arrows
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    </script>
+
+    <script>
+        var swiper = new Swiper(".test-swiper", {
+            slidesPerView: 1,
+            spaceBetween: 10,
+
+            breakpoints: {
+                640: {
+                    slidesPerView: 1,
+                    spaceBetween: 10,
+                },
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                1200: {
+                    slidesPerView: 3.5,
+                    spaceBetween: 30,
+                },
+            },
+            // Navigation arrows
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    </script>
+
+    <script>
+        function handleShowHide() {
+            document.getElementById("menus").classList.toggle("showhide");
+
+            console.log("hhdhd");
+        }
+    </script>
+</body>
+
+</html>

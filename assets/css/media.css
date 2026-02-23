@@ -1,0 +1,1173 @@
+/* 0-767 ex small*/
+/* 1rem=8px */
+@media screen and (max-width: 576px) {
+    html {
+        font-size: 50%;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    .col-1 {
+        width: 8.33%;
+    }
+
+    .col-2 {
+        width: 16.67%;
+    }
+
+    .col-3 {
+        width: 25.00%;
+    }
+
+    .col-4 {
+        width: 33.33%;
+    }
+
+    .col-5 {
+        width: 41.67%;
+    }
+
+    .col-6 {
+        width: 50.00%;
+    }
+
+    .col-7 {
+        width: 58.33%;
+    }
+
+    .col-8 {
+        width: 66.67%;
+    }
+
+    .col-9 {
+        width: 75.00%;
+    }
+
+    .col-10 {
+        width: 83.33%;
+    }
+
+    .col-11 {
+        width: 91.67%;
+    }
+
+    .col-12 {
+        width: 100%;
+    }
+
+    .hero-text {
+        padding-top: 16.9rem;
+        padding-bottom: 2rem;
+    }
+
+    #hero-section h1 {
+        font-size: 3rem;
+        line-height: 3.5rem;
+        font-weight: 600;
+    }
+
+    #hero-section p {
+        font-size: 1.5rem;
+        line-height: 2.6rem;
+    }
+
+    .main-title {
+        font-size: 3.5rem;
+    }
+
+    .sub-title {
+        font-size: 1.5rem;
+        margin-top: 0.5rem;
+        line-height: 2.6rem;
+    }
+
+    .package-maintitle {
+        font-size: 2.5rem;
+    }
+
+    .package-subtitle {
+        margin-top: 0;
+        font-size: 1.3rem;
+        line-height: 2.6rem
+    }
+
+    .about-content {
+        margin-top: 6rem;
+    }
+
+    .about-content h3 {
+        font-size: 3.2rem;
+        margin: 0;
+    }
+
+    .about2-img {
+        margin-right: 0;
+        height: 40rem;
+    }
+
+    .about-text img {
+        width: 6.5rem;
+        height: 6.5rem;
+    }
+
+    .about-text img {
+        width: 7rem;
+        height: 7rem;
+    }
+
+    .about2-img img {
+        border-radius: 10% 0 10% 0;
+    }
+
+    .aboutus2_text img {
+        margin-bottom: 0rem;
+        width: 6rem;
+        height: 4.4rem;
+    }
+
+    .blog-img {
+        height: 45rem;
+    }
+
+    .blog-container h4 {
+        font-size: 2rem;
+    }
+
+    .blog-container h3 {
+        font-size: 2rem;
+        line-height: 3.5rem;
+    }
+
+    .blog-container p {
+        font-size: 1.5rem;
+    }
+
+    .blog-text {
+        padding: 2rem 3rem;
+    }
+
+    .package-title,
+    .destination-list,
+    .blog-container,
+    .contact-us,
+    .gallery-imges {
+        margin-top: 4rem;
+    }
+
+    .contactus-form {
+        margin-right: 0rem;
+    }
+
+    .getintouch-subtitle {
+        font-size: 1.5rem;
+        line-height: 3rem;
+    }
+
+    .getintouch-title {
+        font-size: 4rem;
+    }
+
+    .blog-tips {
+        margin-right: 0;
+    }
+
+    .gimg-text {
+        font-size: 2.6rem;
+    }
+
+    .img-fmr {
+        margin-right: 0rem;
+    }
+
+    .imges-gallery {
+        margin-right: 0;
+    }
+
+    .testimonial-container {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .test-swiper .swiper-button-next,
+    .test-swiper .swiper-button-prev,
+    .destination-list .swiper-button-next,
+    .destination-list .swiper-button-prev {
+        width: 45px;
+        height: 45px;
+    }
+
+    .test-swiper .swiper-button-next {
+        right: 1rem;
+    }
+
+    .test-swiper .swiper-button-prev {
+        left: 1rem;
+    }
+
+    #subscribe .sub-form {
+        border-radius: 1rem;
+        flex-direction: column;
+    }
+
+    .subscribe-btn {
+        width: 40%;
+    }
+
+    .footer-part {
+        margin-left: 0;
+    }
+
+    .hero-search {
+        flex-direction: column;
+        padding: 2rem;
+    }
+
+    .hero-btn {
+        width: 40%;
+        align-self: center;
+    }
+
+    #hero-section {
+        height: auto;
+    }
+
+    section {
+        margin-top: 5rem;
+    }
+
+    footer {
+        padding: 3rem 0;
+    }
+
+    .footer-logo img {
+        width: 15.8rem;
+    }
+
+    .footer-title {
+        font-size: 2rem
+    }
+
+    .contacts-detail,
+    .footer a {
+        font-size: 1.7rem;
+    }
+
+    footer .container {
+        row-gap: 4rem;
+    }
+
+    .footer-part {
+        margin-left: 0;
+    }
+
+    footer {
+        margin-left: 0;
+    }
+}
+
+
+/* 576-767 small :- sm*/
+/* 1rem=8px */
+@media screen and (min-width: 576px) {
+    html {
+        font-size: 50%;
+    }
+
+    .container {
+        max-width: 54rem;
+    }
+
+    .col-sm-1 {
+        width: 8.33%;
+    }
+
+    .col-sm-2 {
+        width: 16.67%;
+    }
+
+    .col-sm-3 {
+        width: 25.00%;
+    }
+
+    .col-sm-4 {
+        width: 33.33%;
+    }
+
+    .col-sm-5 {
+        width: 41.67%;
+    }
+
+    .col-sm-6 {
+        width: 50.00%;
+    }
+
+    .col-sm-7 {
+        width: 58.33%;
+    }
+
+    .col-sm-8 {
+        width: 66.67%;
+    }
+
+    .col-sm-9 {
+        width: 75.00%;
+    }
+
+    .col-sm-10 {
+        width: 83.33%;
+    }
+
+    .col-sm-11 {
+        width: 91.67%;
+    }
+
+    .col-sm-12 {
+        width: 100%;
+    }
+
+    .hero-text {
+        padding-top: 16.9rem;
+        padding-bottom: 2rem;
+    }
+
+    #hero-section h1 {
+        font-size: 3rem;
+        line-height: 3.5rem;
+        font-weight: 600;
+    }
+
+    #hero-section p {
+        font-size: 1.5rem;
+        line-height: 2.6rem;
+    }
+
+    .main-title {
+        font-size: 4rem;
+    }
+
+    .sub-title {
+        font-size: 1.5rem;
+        margin-top: 0.5rem;
+        line-height: 2.6rem;
+    }
+
+    .package-maintitle {
+        font-size: 3rem;
+    }
+
+    .package-subtitle {
+        margin-top: 0;
+        font-size: 1.3rem;
+        line-height: 2.6rem
+    }
+
+    .about-content {
+        margin-top: 6rem;
+    }
+
+    .about-content h3 {
+        font-size: 3.2rem;
+        margin: 0;
+    }
+
+    .about-text img {
+        width: 6.5rem;
+        height: 6.5rem;
+    }
+
+    .about2-img {
+        margin-right: 0;
+        height: 45rem;
+    }
+
+    .about2-img img {
+        border-radius: 9% 0 9% 0;
+    }
+
+    .aboutus2_text img {
+        margin-bottom: 0rem;
+        width: 6rem;
+        height: 4.4rem;
+    }
+
+    .destination-img {
+        height: 34rem;
+    }
+
+    .blog-img {
+        height: 45rem;
+    }
+
+    .blog-container h4 {
+        font-size: 2rem;
+    }
+
+    .blog-container h3 {
+        font-size: 2.3rem;
+        line-height: 3.5rem;
+    }
+
+    .blog-container p {
+        font-size: 1.5rem;
+    }
+
+    .blog-text {
+        padding: 2rem 3rem;
+    }
+
+    .package-title,
+    .destination-list,
+    .blog-container,
+    .contact-us,
+    .gallery-imges {
+        margin-top: 4rem;
+    }
+
+    .contactus-form {
+        margin-right: 0rem;
+        padding: 4rem 3rem;
+    }
+
+    .getintouch-subtitle {
+        font-size: 1.5rem;
+        line-height: 3rem;
+    }
+
+
+    .getintouch-title {
+        font-size: 4rem;
+    }
+
+    .blog-tips {
+        margin-right: 0;
+    }
+
+    .gimg-text {
+        font-size: 2.6rem;
+    }
+
+    .img-fmr {
+        margin-right: 0rem;
+    }
+
+    .imges-gallery {
+        margin-right: 0;
+    }
+
+    .testimonial-container {
+        max-width: 54rem;
+        margin: 0 auto;
+    }
+
+    .test-swiper .swiper-button-next,
+    .test-swiper .swiper-button-prev,
+    .destination-list .swiper-button-next,
+    .destination-list .swiper-button-prev {
+        width: 45px;
+        height: 45px;
+    }
+
+    .test-swiper .swiper-button-next {
+        right: 1rem;
+    }
+
+    .test-swiper .swiper-button-prev {
+        left: 1rem;
+    }
+
+    #subscribe .sub-form {
+        flex-direction: row;
+        border-radius: 4rem;
+    }
+
+    .footer-part {
+        margin-left: 0;
+    }
+
+    footer {
+        margin-left: 0;
+    }
+
+    #hero-section {
+        height: auto;
+    }
+
+    section {
+        margin-top: 5rem;
+    }
+
+    footer {
+        padding: 3rem 0;
+    }
+
+    .footer-logo img {
+        width: 15.8rem;
+    }
+
+    .footer-title {
+        font-size: 2rem
+    }
+
+    .contacts-detail,
+    .footer a {
+        font-size: 1.7rem;
+    }
+
+    footer .container {
+        row-gap: 4rem;
+    }
+}
+
+
+/* 768-991 mediam :- md */
+/* 1rem=9px */
+@media screen and (min-width: 768px) {
+    html {
+        font-size: 56.25%;
+    }
+
+    .container {
+        max-width: 72rem;
+    }
+
+    .col-md-1 {
+        width: 8.33%;
+    }
+
+    .col-md-2 {
+        width: 16.67%;
+    }
+
+    .col-md-3 {
+        width: 25.00%;
+    }
+
+    .col-md-4 {
+        width: 33.33%;
+    }
+
+    .col-md-5 {
+        width: 41.67%;
+    }
+
+    .col-md-6 {
+        width: 50.00%;
+    }
+
+    .col-md-7 {
+        width: 58.33%;
+    }
+
+    .col-md-8 {
+        width: 66.67%;
+    }
+
+    .col-md-9 {
+        width: 75.00%;
+    }
+
+    .col-md-10 {
+        width: 83.33%;
+    }
+
+    .col-md-11 {
+        width: 91.67%;
+    }
+
+    .col-md-12 {
+        width: 100%;
+    }
+
+    .main-title {
+        font-size: 4.5rem;
+    }
+
+    .package-maintitle {
+        font-size: 3.8rem;
+    }
+
+    .package-subtitle {
+        margin-top: 0.5rem;
+        font-size: 1.5rem;
+        line-height: 2.6rem;
+    }
+
+    .hero-text {
+        padding-top: 17.9rem;
+        padding-bottom: 2rem;
+    }
+
+    #hero-section h1 {
+        font-size: 4rem;
+        line-height: 4.5rem;
+    }
+
+    .about2-img {
+        height: 50rem;
+    }
+
+    .about2-img img {
+        border-radius: 17% 0 17% 0;
+    }
+
+    .destination-img {
+        height: 32rem;
+    }
+
+    .blog-img {
+        height: 50rem;
+    }
+
+    .blog-tips {
+        margin: 0 -1rem;
+    }
+
+    .blog-container h3 {
+        font-size: 2.8rem;
+        line-height: 4rem;
+    }
+
+    .blog-text {
+        padding: 2.5rem 6rem;
+    }
+
+    .gimg-text {
+        font-size: 3rem;
+    }
+
+    .img-fmr {
+        margin-right: 2rem;
+    }
+
+    .destination-img img {
+        height: 100%;
+    }
+
+    .testimonial-container {
+        max-width: 72rem;
+        margin: 0 auto;
+    }
+
+    .test-swiper .swiper-button-next,
+    .test-swiper .swiper-button-prev,
+    .destination-list .swiper-button-next,
+    .destination-list .swiper-button-prev {
+        width: 55px;
+        height: 55px;
+    }
+
+    .test-swiper .swiper-button-next {
+        right: 1rem;
+    }
+
+    .test-swiper .swiper-button-prev {
+        left: 79%;
+    }
+
+    .hero-search {
+        flex-direction: row;
+        padding: 0.7rem;
+        padding-left: 4rem;
+    }
+
+    section {
+        margin-top: 8rem;
+    }
+
+    .footer-logo img {
+        width: 25.8rem;
+    }
+
+    .footer-part {
+        margin-left: 3rem;
+    }
+
+    footer {
+        margin-left: -3rem;
+    }
+}
+
+
+/* 992-1199 large :- lg */
+/* 1rem=9px */
+@media screen and (min-width: 992px) {
+    .container {
+        max-width: 96rem;
+    }
+
+    .col-lg-1 {
+        width: 8.33%;
+    }
+
+    .col-lg-2 {
+        width: 16.67%;
+    }
+
+    .col-lg-3 {
+        width: 25.00%;
+    }
+
+    .col-lg-4 {
+        width: 33.33%;
+    }
+
+    .col-lg-5 {
+        width: 41.67%;
+    }
+
+    .col-lg-6 {
+        width: 50.00%;
+    }
+
+    .col-lg-7 {
+        width: 58.33%;
+    }
+
+    .col-lg-8 {
+        width: 66.67%;
+    }
+
+    .col-lg-9 {
+        width: 75.00%;
+    }
+
+    .col-lg-10 {
+        width: 83.33%;
+    }
+
+    .col-lg-11 {
+        width: 91.67%;
+    }
+
+    .col-lg-12 {
+        width: 100%;
+    }
+
+    section {
+        margin-top: 10rem;
+    }
+
+    .main-title {
+        font-size: 6rem;
+    }
+
+    .sub-title {
+        font-size: 1.8rem;
+        margin-top: 2.8rem;
+        line-height: 3.6rem;
+    }
+
+    .package-maintitle {
+        font-size: 4.5rem;
+    }
+
+    .package-subtitle {
+        margin-top: 1.2rem;
+    }
+
+    .about-content {
+        margin-top: 8rem
+    }
+
+    .about-content h3 {
+        margin: 2rem 0 0.5rem 0;
+    }
+
+    .about2-img {
+        margin-right: 6rem;
+        height: 54.9rem;
+    }
+
+    .about-text img {
+        width: 9.4rem;
+        height: 9.3rem;
+    }
+
+    .aboutus2_text img {
+        margin-bottom: 0.8rem;
+        width: 8rem;
+        height: 6.4rem;
+    }
+
+    .destination-img {
+        height: 36rem;
+    }
+
+    .blog-img {
+        height: 58rem;
+    }
+
+    .blog-container h4 {
+        font-size: 2.4rem;
+    }
+
+    .blog-container h3 {
+        font-size: 3.6rem;
+        line-height: 5.1rem;
+    }
+
+    .blog-container p {
+        font-size: 1.8rem;
+    }
+
+    .package-title,
+    .destination-list,
+    .blog-container,
+    .contact-us,
+    .gallery-imges {
+        margin-top: 8rem;
+    }
+
+    .getintouch-title {
+        font-size: 6rem;
+    }
+
+    .getintouch-subtitle {
+        font-size: 1.8rem;
+        line-height: 3.6rem;
+    }
+
+    .imges-gallery {
+        margin-right: 2rem;
+    }
+
+    .testimonial-container {
+        max-width: 96rem;
+        margin: 0 auto;
+    }
+
+    .test-swiper .swiper-button-next {
+        right: 2rem;
+    }
+
+    .test-swiper .swiper-button-prev {
+        left: 83%;
+    }
+
+    .footer-title {
+        font-size: 2.4rem
+    }
+
+    .contacts-detail,
+    .footer a {
+        font-size: 1.8rem;
+    }
+
+    footer .container {
+        row-gap: 6rem;
+    }
+
+    /* nav */
+    .menus-link a {
+        margin: 0 1.1rem;
+    }
+    .logo img{
+        width:21.6rem;
+    }
+}
+
+
+/* 1200-1399 extra large :- xl */
+/* 1rem=10px */
+@media screen and (min-width: 1200px) {
+    html {
+        font-size: 62.5%;
+    }
+
+    .container {
+        max-width: 114rem;
+    }
+
+    .col-xl-1 {
+        width: 8.33%;
+    }
+
+    .col-xl-2 {
+        width: 16.67%;
+    }
+
+    .col-xl-3 {
+        width: 25.00%;
+    }
+
+    .col-xl-4 {
+        width: 33.33%;
+    }
+
+    .col-xl-5 {
+        width: 41.67%;
+    }
+
+    .col-xl-6 {
+        width: 50.00%;
+    }
+
+    .col-xl-7 {
+        width: 58.33%;
+    }
+
+    .col-xl-8 {
+        width: 66.67%;
+    }
+
+    .col-xl-9 {
+        width: 75.00%;
+    }
+
+    .col-xl-10 {
+        width: 83.33%;
+    }
+
+    .col-xl-11 {
+        width: 91.67%;
+    }
+
+    .col-xl-12 {
+        width: 100%;
+    }
+
+    .main-title {
+        font-size: 6rem;
+    }
+
+    .package-maintitle {
+        font-size: 5rem;
+    }
+
+    .package-subtitle {
+        margin-top: 1.2rem;
+    }
+
+    #hero-section {
+        height: 100vh;
+    }
+
+    .hero-text {
+        padding-top: 16.9rem;
+        padding-bottom: 5rem;
+    }
+
+    #hero-section h1 {
+        font-size: 5rem;
+        line-height: 7rem;
+        font-weight: 700;
+    }
+
+    #hero-section p {
+        font-size: 1.8rem;
+        line-height: 3.6rem;
+    }
+
+    .about-content h3 {
+        font-size: 3.9rem;
+        margin: 4.2rem 0 1.2rem 0;
+    }
+
+    .about2-img {
+        margin-right: 8rem;
+    }
+
+    .about2-img img {
+        border-radius: 25% 0 25% 0;
+    }
+
+    .aboutus2_text img {
+        margin-bottom: 5.8rem;
+        width: 8rem;
+        height: 6.4rem;
+    }
+
+    .blog-img {
+        height: 71.9rem;
+    }
+
+    .blog-tips {
+        margin: 0;
+        margin-right: 5.8rem;
+    }
+
+    .destination-img {
+        height: 38.381rem;
+    }
+
+    .contactus-form {
+        margin-right: 6.5rem;
+        padding: 7.5rem 4.1rem;
+    }
+
+    .contacts-detail {
+        font-size: 1.5rem;
+    }
+
+    .gimg-text {
+        font-size: 3.6rem;
+    }
+
+
+    .test-swiper .swiper-button-next,
+    .test-swiper .swiper-button-prev,
+    .destination-list .swiper-button-next,
+    .destination-list .swiper-button-prev {
+        width: 70px;
+        height: 70px;
+    }
+
+    .testimonial-container {
+        max-width: 148.2rem;
+        margin-left: auto;
+    }
+
+    .test-swiper .swiper-button-next {
+        right: 8rem;
+    }
+
+    footer {
+        padding: 11.6rem 0;
+    }
+
+    .footer-logo img {
+        width: 30.8rem;
+    }
+
+    /* nav */
+    .menus-link a {
+        margin: 0 2.8rem;
+    }
+}
+
+
+/* 1400 - any extra extra large :- xxl */
+/* 1rem=10px */
+@media screen and (min-width: 1400px) {
+    .container {
+        max-width: 132rem;
+    }
+
+    .col-xxl-1 {
+        width: 8.33%;
+    }
+
+    .col-xxl-2 {
+        width: 16.67%;
+    }
+
+    .col-xxl-3 {
+        width: 25.00%;
+    }
+
+    .col-xxl-4 {
+        width: 33.33%;
+    }
+
+    .col-xxl-5 {
+        width: 41.67%;
+    }
+
+    .col-xxl-6 {
+        width: 50.00%;
+    }
+
+    .col-xxl-7 {
+        width: 58.33%;
+    }
+
+    .col-xxl-8 {
+        width: 66.67%;
+    }
+
+    .col-xxl-9 {
+        width: 75.00%;
+    }
+
+    .col-xxl-10 {
+        width: 83.33%;
+    }
+
+    .col-xxl-11 {
+        width: 91.67%;
+    }
+
+    .col-xxl-12 {
+        width: 100%;
+    }
+
+    section {
+        margin-top: 15rem;
+    }
+
+    .about-content h3 {
+        font-size: 4.6rem;
+    }
+
+    .about2-img {
+        margin-right: 10rem;
+    }
+
+    .contactus-form {
+        margin-right: 10.5rem;
+    }
+
+    .blog-img {
+        height: 66.9rem;
+    }
+
+    .contacts-detail {
+        font-size: 1.8rem;
+    }
+
+    .test-swiper .swiper-button-prev {
+        left: 82%;
+    }
+
+    .footer-part {
+        margin-left: 7.5rem;
+    }
+
+    .footer-logo img {
+        width: 37.8rem;
+    }
+
+    footer {
+        margin-left: -7.5rem;
+    }
+
+
+}
+
+@media screen and (max-width: 991px) {
+    header nav>ul {
+        display: block;
+        position: fixed;
+        top: 0;
+        right: 0;
+        background-color:chocolate;
+        height: 100vh;
+        width: 75%;
+        transition: all 0.5s;
+    }
+     .showhide{
+        right: -75%;
+    }
+    .submenu {
+        position: relative;
+        top: 0;
+        left: 4.5rem;
+    }
+
+    .subsubmenu {
+        position: relative;
+        left:10%;
+    }
+    
+    nav > i,
+    nav > ul > i {
+        display: inline-block !important;
+        font-size: 2rem;
+        color: white;
+    }
+    .logo img{
+        width:15rem;
+    }
+}

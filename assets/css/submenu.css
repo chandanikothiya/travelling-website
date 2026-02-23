@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-color: aquamarine;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.container {
+    /* width: 92%; */
+    /* min-width:137.2rem ; */
+    max-width: 139.2rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+
+header .container {
+    display: flex;
+    align-items: center;
+    padding: 2rem 0;
+    justify-content: space-between;
+}
+
+header {
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+    background-color: aquamarine;
+}
+
+header nav {
+    margin-left: auto;
+}
+
+header nav>ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.menus-link a{
+    margin: 0 2.8rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+    padding: 1.2rem 0;
+    display: inline-block;
+}
+
+.search {
+    margin: 0 3.35rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+header nav > ul > li {
+    position: relative;
+}
+
+header nav > ul > li:hover .submenu {
+    display: block;
+}
+
+.submenu {
+    position: absolute;
+    top: 4rem;
+    left:0;
+    width: 29rem;
+    display: none;
+}
+
+.submenu > li {
+    position: relative;
+    padding:0.5rem 0;
+}
+
+.subsubmenu {
+    position: absolute;
+    top: 0;
+    left: 72%;
+    width: 100%;
+    display: none;
+}
+.subsubmenu li {
+    padding: 0.5rem 0;
+}
+.submenu>li:hover .subsubmenu {
+    display: block;
+}
+
+.submenu a {
+    margin: 0;
+}
+
+
+@media screen and (min-width: 992px) {
+    html {
+        font-size: 56.25%;
+    }
+    .container {
+        max-width: 96rem;
+    }
+    .menus-link a {
+        margin: 0 1.1rem;
+    }
+}
+
+
+@media screen and (min-width: 1200px) {
+    html {
+        font-size: 62.5%;
+    }
+
+    .container {
+        max-width: 114rem;
+    }
+    .menus-link a {
+        margin: 0 2.8rem;
+    }
+}
+
+
+@media screen and (min-width: 1400px) {
+    .container {
+        max-width: 132rem;
+    }
+
+    .col-xxl-1 {
+        width: 8.33%;
+    }
+
+    .col-xxl-2 {
+        width: 16.67%;
+    }
+
+    .col-xxl-3 {
+        width: 25.00%;
+    }
+
+    .col-xxl-4 {
+        width: 33.33%;
+    }
+
+    .col-xxl-5 {
+        width: 41.67%;
+    }
+
+    .col-xxl-6 {
+        width: 50.00%;
+    }
+
+    .col-xxl-7 {
+        width: 58.33%;
+    }
+
+    .col-xxl-8 {
+        width: 66.67%;
+    }
+
+    .col-xxl-9 {
+        width: 75.00%;
+    }
+
+    .col-xxl-10 {
+        width: 83.33%;
+    }
+
+    .col-xxl-11 {
+        width: 91.67%;
+    }
+
+    .col-xxl-12 {
+        width: 100%;
+    }
+
+    section {
+        margin-top: 15rem;
+    }
+
+    .about-content h3 {
+        font-size: 4.6rem;
+    }
+
+    .about2-img {
+        margin-right: 10rem;
+    }
+
+    .contactus-form {
+        margin-right: 10.5rem;
+    }
+
+    .blog-img {
+        height: 66.9rem;
+    }
+
+    .contacts-detail {
+        font-size: 1.8rem;
+    }
+
+    .test-swiper .swiper-button-prev {
+        left: 82%;
+    }
+
+    .footer-part {
+        margin-left: 7.5rem;
+    }
+
+    .footer-logo img {
+        width: 37.8rem;
+    }
+
+    footer {
+        margin-left: -7.5rem;
+    }
+
+
+}
+
+@media screen and (max-width: 800px) {
+    header nav>ul {
+        display: block;
+        position: fixed;
+        top: 0;
+        right: 0;
+        background-color:brown;
+        height: 100vh;
+        width: 36%;
+    }
+
+    .submenu {
+        position: relative;
+        top: 0;
+        left: 5.5rem;
+    }
+
+    .subsubmenu {
+        position: relative;
+        left:10%;
+    }
+}
+
